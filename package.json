@@ -1,0 +1,13 @@
+{
+  "name": "dragonball-torneos",
+  "private": true,
+  "type": "module",
+  "description": "Pruebas de navegador (opcionales) y generación de capturas. La aplicación en sí no necesita Node.",
+  "scripts": {
+    "e2e": "node tests/e2e/flujo.mjs",
+    "capturas": "node scripts/capturas.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.45.0"
+  }
+}

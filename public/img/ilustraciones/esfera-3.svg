@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 215" role="img" aria-label="Esfera del dragón de 3 estrellas">
+<defs>
+<radialGradient id="eb" cx=".34" cy=".28" r=".95"><stop offset="0" stop-color="#fff0b0"/><stop offset=".22" stop-color="#ffc13d"/><stop offset=".55" stop-color="#f4780f"/><stop offset="1" stop-color="#a73a05"/></radialGradient>
+<radialGradient id="er" cx=".72" cy=".8" r=".5"><stop offset="0" stop-color="#ffd37a" stop-opacity=".7"/><stop offset="1" stop-color="#ffd37a" stop-opacity="0"/></radialGradient>
+<linearGradient id="es" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5d4d"/><stop offset="1" stop-color="#bd141b"/></linearGradient>
+<clipPath id="ec"><circle cx="100" cy="98" r="88"/></clipPath>
+</defs>
+<ellipse cx="100" cy="187.76" rx="68.64" ry="12.32" fill="#2a1409" opacity=".22"/>
+<circle cx="100" cy="98" r="88" fill="url(#eb)" stroke="#2a1409" stroke-width="4.84"/>
+<g clip-path="url(#ec)">
+<circle cx="100" cy="98" r="88" fill="url(#er)"/>
+<path d="M183.6 71.6 A88 88 0 0 1 73.6 181.6 A110 110 0 0 0 183.6 71.6Z" fill="#6b2203" opacity=".28"/>
+</g>
+<polygon points="101.32,42.56 106.75,57.08 122.24,57.76 110.11,67.42 114.25,82.36 101.32,73.8 88.39,82.36 92.53,67.42 80.4,57.76 95.89,57.08" fill="#7d0d12" opacity=".55"/>
+<polygon points="100,40.36 105.43,54.88 120.92,55.56 108.79,65.22 112.93,80.16 100,71.6 87.07,80.16 91.21,65.22 79.08,55.56 94.57,54.88" fill="url(#es)" stroke="#6d0a10" stroke-width="2.64" stroke-linejoin="round"/>
+<polygon points="97.36,47.18 100.35,55.17 108.87,55.54 102.19,60.85 104.47,69.07 97.36,64.36 90.25,69.07 92.53,60.85 85.85,55.54 94.37,55.17" fill="#ff9d8f" opacity=".55"/>
+<polygon points="65.68,104.6 71.11,119.12 86.6,119.8 74.47,129.46 78.61,144.4 65.68,135.84 52.75,144.4 56.89,129.46 44.76,119.8 60.25,119.12" fill="#7d0d12" opacity=".55"/>
+<polygon points="64.36,102.4 69.79,116.92 85.28,117.6 73.15,127.26 77.29,142.2 64.36,133.64 51.43,142.2 55.57,127.26 43.44,117.6 58.93,116.92" fill="url(#es)" stroke="#6d0a10" stroke-width="2.64" stroke-linejoin="round"/>
+<polygon points="61.72,109.22 64.71,117.21 73.23,117.58 66.55,122.89 68.83,131.11 61.72,126.4 54.61,131.11 56.89,122.89 50.21,117.58 58.73,117.21" fill="#ff9d8f" opacity=".55"/>
+<polygon points="136.96,104.6 142.39,119.12 157.88,119.8 145.75,129.46 149.89,144.4 136.96,135.84 124.03,144.4 128.17,129.46 116.04,119.8 131.53,119.12" fill="#7d0d12" opacity=".55"/>
+<polygon points="135.64,102.4 141.07,116.92 156.56,117.6 144.43,127.26 148.57,142.2 135.64,133.64 122.71,142.2 126.85,127.26 114.72,117.6 130.21,116.92" fill="url(#es)" stroke="#6d0a10" stroke-width="2.64" stroke-linejoin="round"/>
+<polygon points="133,109.22 135.99,117.21 144.51,117.58 137.83,122.89 140.11,131.11 133,126.4 125.89,131.11 128.17,122.89 121.49,117.58 130.01,117.21" fill="#ff9d8f" opacity=".55"/>
+<path d="M43.68 71.6 A65.12 65.12 0 0 1 85.92 36.4 A44 44 0 0 0 43.68 71.6Z" fill="#fff" opacity=".85"/>
+<circle cx="93.84" cy="31.12" r="3.96" fill="#fff" opacity=".9"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-label="Cápsula">
+
+<defs>
+<linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#dfe8f0"/><stop offset="1" stop-color="#9eb0c2"/></linearGradient>
+<linearGradient id="ro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a78"/><stop offset=".5" stop-color="#e03030"/><stop offset="1" stop-color="#8f1219"/></linearGradient>
+<linearGradient id="or" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8780c"/><stop offset=".45" stop-color="#ffe27a"/><stop offset="1" stop-color="#b98510"/></linearGradient>
+<clipPath id="pil"><rect x="30" y="46" width="180" height="64" rx="32"/></clipPath>
+</defs>
+<ellipse cx="124" cy="132" rx="84" ry="8" fill="#2a1409" opacity=".22"/>
+<g transform="rotate(-14 120 78)">
+<g clip-path="url(#pil)">
+<rect x="30" y="46" width="90" height="64" fill="url(#bl)"/>
+<rect x="120" y="46" width="90" height="64" fill="url(#ro)"/>
+<path d="M30 92 Q120 112 210 92 L210 112 L30 112Z" fill="#2a1409" opacity=".14"/>
+</g>
+<rect x="30" y="46" width="180" height="64" rx="32" fill="none" stroke="#2a1409" stroke-width="5"/>
+<rect x="112" y="45" width="16" height="66" fill="url(#or)" stroke="#2a1409" stroke-width="4"/>
+<circle cx="120" cy="78" r="8" fill="#ffd34d" stroke="#2a1409" stroke-width="3.5"/><circle cx="118" cy="76" r="2.5" fill="#fff"/>
+<rect x="46" y="53" width="58" height="9" rx="4.5" fill="#fff" opacity=".9"/>
+<rect x="138" y="53" width="52" height="8" rx="4" fill="#fff" opacity=".6"/>
+<circle cx="50" cy="68" r="3" fill="#fff" opacity=".9"/>
+</g>
+<g stroke="#2a1409" stroke-width="2.5" stroke-linejoin="round">
+<polygon points="214,16 216.96,23.92 225.41,24.29 218.79,29.56 221.05,37.71 214,33.04 206.95,37.71 209.21,29.56 202.59,24.29 211.04,23.92" fill="#ffd34d"/><polygon points="30,26 31.97,31.28 37.61,31.53 33.2,35.04 34.7,40.47 30,37.36 25.3,40.47 26.8,35.04 22.39,31.53 28.03,31.28" fill="#ffd34d"/><polygon points="222,56 223.48,59.96 227.71,60.15 224.4,62.78 225.53,66.85 222,64.52 218.47,66.85 219.6,62.78 216.29,60.15 220.52,59.96" fill="#fff"/>
+</g>
+</svg>

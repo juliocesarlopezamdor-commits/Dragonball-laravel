@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 215" role="img" aria-label="Esfera del dragón de 1 estrella">
+<defs>
+<radialGradient id="eb" cx=".34" cy=".28" r=".95"><stop offset="0" stop-color="#fff0b0"/><stop offset=".22" stop-color="#ffc13d"/><stop offset=".55" stop-color="#f4780f"/><stop offset="1" stop-color="#a73a05"/></radialGradient>
+<radialGradient id="er" cx=".72" cy=".8" r=".5"><stop offset="0" stop-color="#ffd37a" stop-opacity=".7"/><stop offset="1" stop-color="#ffd37a" stop-opacity="0"/></radialGradient>
+<linearGradient id="es" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5d4d"/><stop offset="1" stop-color="#bd141b"/></linearGradient>
+<clipPath id="ec"><circle cx="100" cy="98" r="88"/></clipPath>
+</defs>
+<ellipse cx="100" cy="187.76" rx="68.64" ry="12.32" fill="#2a1409" opacity=".22"/>
+<circle cx="100" cy="98" r="88" fill="url(#eb)" stroke="#2a1409" stroke-width="4.84"/>
+<g clip-path="url(#ec)">
+<circle cx="100" cy="98" r="88" fill="url(#er)"/>
+<path d="M183.6 71.6 A88 88 0 0 1 73.6 181.6 A110 110 0 0 0 183.6 71.6Z" fill="#6b2203" opacity=".28"/>
+</g>
+<polygon points="101.9,69.49 109.72,90.4 132.03,91.38 114.56,105.28 120.52,126.8 101.9,114.47 83.28,126.8 89.25,105.28 71.77,91.38 94.08,90.4" fill="#7d0d12" opacity=".55"/>
+<polygon points="100,66.32 107.82,87.24 130.13,88.21 112.65,102.11 118.62,123.63 100,111.31 81.38,123.63 87.35,102.11 69.87,88.21 92.18,87.24" fill="url(#es)" stroke="#6d0a10" stroke-width="3.8" stroke-linejoin="round"/>
+<polygon points="96.2,76.14 100.5,87.64 112.77,88.18 103.16,95.83 106.44,107.66 96.2,100.88 85.96,107.66 89.24,95.83 79.63,88.18 91.9,87.64" fill="#ff9d8f" opacity=".55"/>
+<path d="M43.68 71.6 A65.12 65.12 0 0 1 85.92 36.4 A44 44 0 0 0 43.68 71.6Z" fill="#fff" opacity=".85"/>
+<circle cx="93.84" cy="31.12" r="3.96" fill="#fff" opacity=".9"/>
+</svg>
